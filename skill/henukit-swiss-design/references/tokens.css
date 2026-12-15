@@ -1,0 +1,121 @@
+/* HENU Kit (henukit.cn) Design Tokens & Blueprint Utilities (Aligned with henukit-design) */
+
+:root {
+  /* Layout */
+  --hk-site: 1440px;
+  --hk-grid: 72px;
+
+  /* Surface & Text Colors */
+  --color-paper: #f2f0ea;
+  --color-paper-raised: #ffffff;
+  --color-ink: #161513;
+  --color-muted: #6b6a66;
+
+  /* Accent & Focus */
+  --color-accent: #ff4d00;
+  --color-accent-text: #bb3800;
+  --color-accent-deep: #d84300;
+  --color-focus-ring: #d84300;
+  --color-accent-soft: #ffe9de;
+
+  /* Hairline Borders & Blueprint Grid */
+  --color-line: rgba(22, 21, 19, 0.14);
+  --color-line-dark: rgba(242, 240, 234, 0.16);
+
+  /* Semantic Status Colors */
+  --color-success: #3e7c4f;
+  --color-warning: #c79a2a;
+  --color-danger: #c2401f;
+  --color-info: #175cd3;
+
+  /* 7 Library Category Cover & Spine Palettes (Binding Distinction Only - Do Not Promote to Global Palette) */
+  --cover-ho: #faf6ee; --spine-ho: #8b5e34; --text-ho: #6b4423; /* 复习讲义 HO */
+  --cover-ex: #f2f5f8; --spine-ex: #2c4a6e; --text-ex: #233d5c; /* 往年真题 EX */
+  --cover-sl: #faf3f0; --spine-sl: #8c3f2b; --text-sl: #6e3020; /* 课件 SL */
+  --cover-pr: #f8f5ee; --spine-pr: #7a6328; --text-pr: #5c4a1d; /* 题库练习 PR */
+  --cover-an: #f4f4f1; --spine-an: #4f5459; --text-an: #3b3f44; /* 答案解析 AN */
+  --cover-no: #f3f7f3; --spine-no: #2f5d46; --text-no: #234836; /* 笔记总结 NO */
+  --cover-tb: #f6f1e9; --spine-tb: #6d4230; --text-tb: #543123; /* 电子版教材 TB */
+
+  /* Typography */
+  --font-display: "Space Grotesk", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Space Grotesk", sans-serif;
+  --font-mono: "IBM Plex Mono", "Roboto Mono", "PingFang SC", "Noto Sans Mono CJK SC", monospace;
+
+  /* Motion */
+  --hk-ui: 150ms;
+  --hk-fast: 120ms;
+  --hk-base: 200ms;
+  --ease-enter: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-wipe: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+/* Blueprint 72px x 72px Grid Backgrounds */
+.bg-blueprint {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  background-image:
+    linear-gradient(to right, var(--color-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-line) 1px, transparent 1px);
+  background-size: var(--hk-grid) var(--hk-grid);
+}
+
+.bg-blueprint-dark {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  background-image:
+    linear-gradient(to right, var(--color-line-dark) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-line-dark) 1px, transparent 1px);
+  background-size: var(--hk-grid) var(--hk-grid);
+}
+
+/* Global Focus & Selection */
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Keyframe Animations (Reduced-Motion Safe) */
+@keyframes hk-enter-rise {
+  from { opacity: 0; transform: translateY(36px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hk-grow-x {
+  from { transform: scaleX(0); transform-origin: left center; }
+  to { transform: scaleX(1); transform-origin: left center; }
+}
+
+@keyframes hk-wipe-x {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes hk-flip-up {
+  from { opacity: 0; transform: perspective(900px) translateY(60%) rotateX(-90deg); }
+  to { opacity: 1; transform: perspective(900px) translateY(0) rotateX(0deg); }
+}
+
+@keyframes hk-spine-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes hk-page-dash {
+  0% { stroke-dashoffset: 90; }
+  74.286%, 100% { stroke-dashoffset: -90; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hk-enter-rise { animation: hk-enter-rise 700ms var(--ease-enter) both; }
+  .hk-grow-x { animation: hk-grow-x 500ms var(--ease-enter) 400ms both; }
+  .hk-wipe-x { animation: hk-wipe-x 600ms var(--ease-wipe) both; }
+  .hk-flip-up { animation: hk-flip-up 900ms var(--ease-enter) both; }
+  .hk-spine-loop { animation: hk-spine-float 3.2s ease-in-out infinite; }
+  .hk-page-turn { stroke-dasharray: 90; animation: hk-page-dash 3.5s ease-in-out infinite; }
+}

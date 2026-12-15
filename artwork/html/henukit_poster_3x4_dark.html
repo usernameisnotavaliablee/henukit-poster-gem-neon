@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<style>
+@page { size: 1200px 1600px; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; border-radius: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body {
+  width: 1200px;
+  height: 1600px;
+  background-color: #161513;
+  color: #f2f0ea;
+  background-image:
+    linear-gradient(to right, rgba(242, 240, 234, 0.16) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 240, 234, 0.16) 1px, transparent 1px);
+  background-size: 96px 96px;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "Noto Sans CJK SC", "PingFang SC", "Space Grotesk", sans-serif;
+}
+.mono { font-family: "IBM Plex Mono", "Roboto Mono", "Noto Sans Mono CJK SC", monospace; font-variant-numeric: tabular-nums; }
+.slash { margin: 0 8px; opacity: 0.45; }
+.topbar {
+  height: 60px;
+  border-bottom: 1.5px solid rgba(242, 240, 234, 0.26);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.wordmark {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+.wordmark .reg { color: #ff4d00; font-size: 0.62em; vertical-align: super; margin-left: 2px; }
+.wordmark-sub { font-size: 13px; letter-spacing: 0.28em; margin-left: 22px; opacity: 0.55; }
+.locator { font-size: 16px; letter-spacing: 0.14em; white-space: nowrap; }
+.locator .num { color: #ff4d00; font-weight: 700; }
+.eyebrow { font-size: 16px; letter-spacing: 0.22em; color: #ff4d00; font-weight: 700; margin-bottom: 24px; }
+h1 {
+  font-family: "Space Grotesk", "Noto Sans CJK SC", "PingFang SC", sans-serif;
+  font-size: 114px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.accent-rule { width: 108px; height: 3px; background-color: #ff4d00; margin: 36px 0 31px; }
+.copy { font-size: 30px; line-height: 1.62; color: rgba(242, 240, 234, 0.80); }
+.tags { margin-top: 34px; display: flex; gap: 29px; font-size: 18px; color: rgba(242, 240, 234, 0.64); }
+.tags span { white-space: nowrap; }
+.tags .plus { color: #ff4d00; font-weight: 700; margin-right: 7px; }
+.fig-top { font-size: 14px; letter-spacing: 0.14em; color: rgba(242, 240, 234, 0.64); }
+.fig-top .fig-id { color: #ff4d00; font-weight: 700; margin-right: 12px; }
+.fig-stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 22px 36px; }
+.fig-bottom { display: flex; justify-content: flex-end; font-size: 23px; color: #ff4d00; font-weight: 700; line-height: 1; }
+
+.hero {
+  padding: 62px 0 48px;
+}
+.figure-panel {
+  flex: 1;
+  border: 1.5px solid rgba(242, 240, 234, 0.26);
+  background: rgba(22, 21, 19, 0.88);
+  padding: 29px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-bottom: 43px;
+}
+.fig-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer {
+  height: 106px;
+  border-top: 1.5px solid rgba(242, 240, 234, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.entry-url { font-size: 34px; font-weight: 700; white-space: nowrap; }
+.disclaimer { font-size: 16px; color: rgba(242, 240, 234, 0.64); letter-spacing: 0.04em; white-space: nowrap; }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div><span class="wordmark">henukit<span class="reg">®</span></span></div>
+    <div class="locator mono"><span class="num">01</span><span class="slash">/</span><span>LIBRARY</span></div>
+  </header>
+  
+  <section class="hero">
+    <div class="eyebrow mono">01 <span class="slash">/</span> FINAL SPRINT</div>
+    <h1>速通有kit<br/>期末不烧心</h1>
+    <div class="accent-rule"></div>
+    <p class="copy">选定课程，筛出往年真题、讲义与课件，直接开始复习。</p>
+  </section>
+  <section class="figure-panel">
+    <div class="fig-top mono"><span class="fig-id">FIG.02</span>资料库<span class="slash">/</span>LIBRARY</div>
+    <div class="fig-stage"><svg viewBox="0 0 240 160" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="45" y="36" width="22" height="96" fill="none" stroke="rgba(242, 240, 234, 0.65)" stroke-width="1"/>
+          <line x1="50" y1="46" x2="62" y2="46" stroke="#ff4d00" stroke-width="1.5"/>
+          <rect x="77" y="16" width="22" height="116" fill="none" stroke="rgba(242, 240, 234, 0.65)" stroke-width="1"/>
+          <line x1="82" y1="26" x2="94" y2="26" stroke="#ff4d00" stroke-width="1.5"/>
+          <rect x="109" y="44" width="22" height="88" fill="none" stroke="rgba(242, 240, 234, 0.65)" stroke-width="1"/>
+          <line x1="114" y1="54" x2="126" y2="54" stroke="#ff4d00" stroke-width="1.5"/>
+          <rect x="141" y="24" width="22" height="108" fill="none" stroke="rgba(242, 240, 234, 0.65)" stroke-width="1"/>
+          <line x1="146" y1="34" x2="158" y2="34" stroke="#ff4d00" stroke-width="1.5"/>
+          <rect x="173" y="34" width="22" height="98" fill="none" stroke="rgba(242, 240, 234, 0.65)" stroke-width="1"/>
+          <line x1="178" y1="44" x2="190" y2="44" stroke="#ff4d00" stroke-width="1.5"/>
+          <line x1="28" y1="132" x2="212" y2="132" stroke="rgba(242, 240, 234, 0.80)" stroke-width="1.5"/>
+          <line x1="75" y1="142" x2="165" y2="142" stroke="#ff4d00" stroke-width="1.5"/>
+        </svg></div>
+    <div class="fig-bottom-bar">
+      <div class="tags" style="margin-top:0;"><span><span class="plus mono">+</span>往年真题</span><span><span class="plus mono">+</span>复习讲义</span><span><span class="plus mono">+</span>课程课件</span><span><span class="plus mono">+</span>电子教材</span></div>
+      <span class="fig-bottom mono">+</span>
+    </div>
+  </section>
+  <footer class="footer">
+    <span class="entry-url mono">henukit.cn/library</span>
+    <span class="disclaimer">学生自主运营 · 非河南大学官方项目</span>
+  </footer>
+</body>
+</html>

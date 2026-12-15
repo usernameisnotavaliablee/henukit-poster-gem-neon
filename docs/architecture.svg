@@ -1,0 +1,129 @@
+<svg viewBox="0 0 1280 720" width="1280" height="720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M 64 0 L 0 0 0 64" fill="none" stroke="rgba(22,21,19,0.12)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#f2f0ea"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <!-- Top Header -->
+  <line x1="48" y1="78" x2="1232" y2="78" stroke="#161513" stroke-width="1.5"/>
+  <text x="48" y="56" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700" fill="#161513">henukit</text>
+  <text x="137" y="47" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="700" fill="#ff4d00">®</text>
+  <text x="172" y="55" font-family="Roboto Mono, monospace" font-size="13" fill="#6b6a66" letter-spacing="2">SYSTEM ARCHITECTURE // REPRODUCIBLE PIPELINE</text>
+  <text x="1232" y="55" text-anchor="end" font-family="Roboto Mono, monospace" font-size="13" font-weight="700" fill="#bb3800">FIG.ARCH / 01</text>
+
+  <!-- Title -->
+  <text x="48" y="138" font-family="Space Grotesk, Noto Sans CJK SC, sans-serif" font-size="36" font-weight="700" fill="#161513">HENU Kit 瑞士蓝图物料生产与复现架构</text>
+  <rect x="48" y="156" width="84" height="3" fill="#ff4d00"/>
+
+  <!-- 4 Pipeline Columns -->
+  <!-- Stage 01: Skill & Tokens -->
+  <g transform="translate(48, 200)">
+    <rect x="0" y="0" width="260" height="372" fill="#f2f0ea" stroke="#161513" stroke-width="1.5"/>
+    <rect x="0" y="0" width="260" height="42" fill="#161513"/>
+    <text x="16" y="26" font-family="Roboto Mono, monospace" font-size="13" font-weight="700" fill="#ff4d00">01 / SPEC &amp; SKILL</text>
+    <text x="16" y="78" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#161513">设计系统与规范层</text>
+    <line x1="16" y1="94" x2="244" y2="94" stroke="rgba(22,21,19,0.2)" stroke-width="1"/>
+
+    <rect x="16" y="112" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="136" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#bb3800">SKILL.md</text>
+    <text x="28" y="156" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#161513">品牌红线 · 文案节奏 · 渲染流</text>
+
+    <rect x="16" y="186" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="210" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#bb3800">tokens.css</text>
+    <text x="28" y="230" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#161513">色彩令牌 · 72px网格 · 动效曲线</text>
+
+    <rect x="16" y="260" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="284" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#bb3800">components-and-motion.md</text>
+    <text x="28" y="304" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#161513">7组装帧色 · 画幅公式 · 组件规格</text>
+
+    <text x="16" y="352" font-family="Roboto Mono, monospace" font-size="11" fill="#6b6a66">DIR: skill/henukit-swiss-design/</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="308" y1="386" x2="352" y2="386" stroke="#ff4d00" stroke-width="2"/>
+  <polyline points="344,379 354,386 344,393" stroke="#ff4d00" stroke-width="2" fill="none"/>
+
+  <!-- Stage 02: Web Templates -->
+  <g transform="translate(356, 200)">
+    <rect x="0" y="0" width="260" height="372" fill="#f2f0ea" stroke="#161513" stroke-width="1.5"/>
+    <rect x="0" y="0" width="260" height="42" fill="#161513"/>
+    <text x="16" y="26" font-family="Roboto Mono, monospace" font-size="13" font-weight="700" fill="#ff4d00">02 / WEB SOURCE</text>
+    <text x="16" y="78" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#161513">前端模板与矢量线稿</text>
+    <line x1="16" y1="94" x2="244" y2="94" stroke="rgba(22,21,19,0.2)" stroke-width="1"/>
+
+    <rect x="16" y="112" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="136" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#161513">4x3 Light / Dark HTML</text>
+    <text x="28" y="156" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">1600×1200 CSS · 左文右图母版</text>
+
+    <rect x="16" y="186" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="210" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#161513">3x4 Light / Dark HTML</text>
+    <text x="28" y="230" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">1200×1600 CSS · 上文下图母版</text>
+
+    <rect x="16" y="260" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="284" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#bb3800">Inline FIG.02 SVG</text>
+    <text x="28" y="304" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">240×160 无填充 5 书脊精确坐标</text>
+
+    <text x="16" y="352" font-family="Roboto Mono, monospace" font-size="11" fill="#6b6a66">DIR: artwork/html/</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="616" y1="386" x2="660" y2="386" stroke="#ff4d00" stroke-width="2"/>
+  <polyline points="652,379 662,386 652,393" stroke="#ff4d00" stroke-width="2" fill="none"/>
+
+  <!-- Stage 03: Render Pipeline -->
+  <g transform="translate(664, 200)">
+    <rect x="0" y="0" width="260" height="372" fill="#161513" stroke="#161513" stroke-width="1.5"/>
+    <rect x="0" y="0" width="260" height="42" fill="#ff4d00"/>
+    <text x="16" y="26" font-family="Roboto Mono, monospace" font-size="13" font-weight="700" fill="#161513">03 / RENDER ENGINE</text>
+    <text x="16" y="78" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#f2f0ea">确定性矢量渲染管线</text>
+    <line x1="16" y1="94" x2="244" y2="94" stroke="rgba(242,240,234,0.22)" stroke-width="1"/>
+
+    <rect x="16" y="112" width="228" height="68" fill="rgba(242,240,234,0.06)" stroke="rgba(242,240,234,0.28)" stroke-width="1"/>
+    <text x="28" y="138" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#ff4d00">1. WeasyPrint</text>
+    <text x="28" y="160" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#f2f0ea">HTML/CSS + SVG → 矢量 PDF</text>
+
+    <rect x="16" y="196" width="228" height="68" fill="rgba(242,240,234,0.06)" stroke="rgba(242,240,234,0.28)" stroke-width="1"/>
+    <text x="28" y="222" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#ff4d00">2. pypdfium2 (scale 8/3)</text>
+    <text x="28" y="244" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#f2f0ea">96 DPI → 2× Retina 高清光栅</text>
+
+    <rect x="16" y="280" width="228" height="46" fill="rgba(242,240,234,0.06)" stroke="rgba(242,240,234,0.28)" stroke-width="1"/>
+    <text x="24" y="307" font-family="Roboto Mono, monospace" font-size="10.5" fill="#f2f0ea">python3 scripts/render_posters.py</text>
+
+    <text x="16" y="352" font-family="Roboto Mono, monospace" font-size="11" fill="rgba(242,240,234,0.6)">ZERO AI IMAGE GEN · 100% EXACT</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="924" y1="386" x2="968" y2="386" stroke="#ff4d00" stroke-width="2"/>
+  <polyline points="960,379 970,386 960,393" stroke="#ff4d00" stroke-width="2" fill="none"/>
+
+  <!-- Stage 04: Deliverables & Verification -->
+  <g transform="translate(972, 200)">
+    <rect x="0" y="0" width="260" height="372" fill="#f2f0ea" stroke="#161513" stroke-width="1.5"/>
+    <rect x="0" y="0" width="260" height="42" fill="#161513"/>
+    <text x="16" y="26" font-family="Roboto Mono, monospace" font-size="13" font-weight="700" fill="#ff4d00">04 / DELIVERABLES</text>
+    <text x="16" y="78" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#161513">成品与可复现校验</text>
+    <line x1="16" y1="94" x2="244" y2="94" stroke="rgba(22,21,19,0.2)" stroke-width="1"/>
+
+    <rect x="16" y="112" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="136" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#161513">4:3 PNG (3200×2400)</text>
+    <text x="28" y="156" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">横版浅色 · 横版深色两版</text>
+
+    <rect x="16" y="186" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="210" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#161513">3:4 PNG (2400×3200)</text>
+    <text x="28" y="230" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">竖版浅色 · 竖版深色两版</text>
+
+    <rect x="16" y="260" width="228" height="58" fill="#ffffff" stroke="rgba(22,21,19,0.28)" stroke-width="1"/>
+    <text x="28" y="284" font-family="Roboto Mono, monospace" font-size="12" font-weight="700" fill="#bb3800">SHA256SUMS + Docs</text>
+    <text x="28" y="304" font-family="Noto Sans CJK SC, sans-serif" font-size="12" fill="#6b6a66">完整性校验 · 微调指南文档</text>
+
+    <text x="16" y="352" font-family="Roboto Mono, monospace" font-size="11" fill="#6b6a66">DIR: artwork/png/ &amp; docs/</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="48" y1="640" x2="1232" y2="640" stroke="#161513" stroke-width="1.5"/>
+  <text x="48" y="676" font-family="Roboto Mono, monospace" font-size="16" font-weight="700" fill="#161513">henukit.cn/library</text>
+  <text x="1232" y="676" text-anchor="end" font-family="Noto Sans CJK SC, sans-serif" font-size="14" fill="#6b6a66">学生自主运营 · 非河南大学官方项目</text>
+</svg>
