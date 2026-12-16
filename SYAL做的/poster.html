@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>HENU Kit 资料库 · 海报 v3</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  html, body { background: #222; overflow: visible; height: auto; }
+  body { padding: 20px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+  .pg { position: relative; overflow: hidden; color: var(--ink); font-family: var(--sans); font-synthesis: none; -webkit-font-smoothing: antialiased; flex: none;
+    background-color: var(--paper);
+    background-image: linear-gradient(rgba(22,21,19,.055) 1px, transparent 1px), linear-gradient(90deg, rgba(22,21,19,.055) 1px, transparent 1px);
+    background-size: 72px 72px; background-position: -1px -1px; }
+  .pg .abs { position: absolute; }
+  .pg .bar { position: absolute; left: 0; right: 0; height: 1px; background: var(--line); }
+  .pg .plus { position: absolute; font-family: "IBM Plex Mono"; color: var(--muted); }
+  .chips { position: absolute; display: flex; gap: 10px; }
+  .chips span { border: 1px solid var(--line2); font-family: var(--mono); color: var(--ink); padding: 8px 16px; white-space: nowrap; }
+  .chips span.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .stat { position: absolute; white-space: nowrap; }
+  .stat .u { font-family: var(--sans); font-weight: 700; font-synthesis: weight; margin-left: 12px; }
+  #p-vertical { width: 1080px; height: 1920px; }
+  #p-cover { width: 1800px; height: 766px; }
+  #p-square { width: 1080px; height: 1080px; }
+</style>
+</head>
+<body>
+
+<!-- 1. 竖版主海报 1080×1920（带二维码） -->
+<div class="pg" id="p-vertical">
+  <div class="bar" style="top:240px"></div>
+  <div class="abs logo" style="left:72px;top:166px;font-size:44px">henukit<i>°</i></div>
+  <div class="abs idx" style="right:72px;top:190px;font-size:20px">KEEP IN TOUCH</div>
+  <div class="abs idx" style="left:72px;top:300px;font-size:24px">HENU KIT · <b>01</b> / LIBRARY</div>
+  <div class="abs h1" style="left:66px;top:350px;font-size:150px">河大期末<br>复习资料库</div>
+  <div id="vArt"></div>
+  <div class="rule" style="left:72px;top:704px;width:120px"></div>
+  <div class="abs body" style="left:72px;top:736px;font-size:40px;color:var(--ink)">河大同学自己整理的期末资料，<br>按课程放在一个网站上。</div>
+  <div class="stat" style="left:72px;top:900px"><span class="num" style="font-size:150px">50</span><span class="u" style="font-size:44px">个科目</span></div>
+  <div class="stat" style="left:520px;top:900px"><span class="num" style="font-size:150px">760</span><span class="u" style="font-size:44px">多个文件</span></div>
+  <div class="hair" style="left:72px;top:1072px;width:936px"></div>
+  <div class="chips" style="left:72px;top:1100px;font-size:24px"><span class="on">往年真题</span><span>回忆版</span><span>个人笔记</span><span>复习讲义</span><span>题库练习</span></div>
+  <div class="abs h2" style="left:72px;top:1190px;font-size:56px">全部免费，不卖资料。</div>
+  <div class="abs body" style="left:72px;top:1272px;font-size:32px;color:var(--ink)">线上可以直接下载。资料在 GitHub 上开源。</div>
+  <div class="abs fig" style="left:72px;top:1352px;font-size:18px">FIG.09 二维码 / SCAN</div>
+  <div class="qrbox" style="left:72px;top:1386px;width:300px;height:300px"><img src="assets/img/qr_library.png" style="left:27px;top:27px;width:246px;height:246px"></div>
+  <div class="abs num" style="left:410px;top:1410px;font-size:56px;color:var(--orange)">→</div>
+  <div class="abs num" style="left:410px;top:1486px;font-size:64px;line-height:1.05">henukit.cn<br>/library</div>
+  <div class="abs mono" style="left:410px;top:1640px;font-size:22px;color:var(--ink)">扫码直接打开</div>
+  <div class="bar" style="top:1740px"></div>
+  <div class="abs mono" style="left:72px;top:1764px;font-size:20px;color:var(--ink)">学生自主运营 · 非河南大学官方项目</div>
+  <div class="plus" style="right:72px;top:1754px;font-size:28px">+</div>
+</div>
+
+<!-- 2. 公众号封面 2.35:1 1800×766（转发时会裁中间的方形，标题放在中间） -->
+<div class="pg" id="p-cover">
+  <div class="abs logo" style="left:72px;top:52px;font-size:36px">henukit<i>°</i></div>
+  <div class="abs idx" style="right:72px;top:68px;font-size:18px">01 / LIBRARY</div>
+  <div class="bar" style="top:112px"></div>
+  <div class="abs idx" style="left:560px;top:200px;font-size:22px">HENU KIT · <b>LIBRARY</b></div>
+  <div class="abs h1" style="left:556px;top:244px;font-size:132px">河大期末<br>复习资料库</div>
+  <div class="rule" style="left:560px;top:560px;width:120px"></div>
+  <div class="abs mono" style="left:560px;top:586px;font-size:24px;color:var(--ink)">50 个科目、760 多个文件，全部免费</div>
+  <div id="coverArt"></div>
+  <div class="abs idx" style="left:72px;top:200px;font-size:18px">INDEX / 资料类型</div>
+  <div class="abs" style="left:72px;top:240px;width:360px;font-family:var(--mono);font-size:24px;line-height:66px;color:var(--ink)">
+    <div style="border-top:1px solid var(--line2)"><span style="color:var(--orange-text);margin-right:18px">01</span>往年真题</div>
+    <div style="border-top:1px solid var(--line2)"><span style="color:var(--orange-text);margin-right:18px">02</span>回忆版</div>
+    <div style="border-top:1px solid var(--line2)"><span style="color:var(--orange-text);margin-right:18px">03</span>个人笔记</div>
+    <div style="border-top:1px solid var(--line2)"><span style="color:var(--orange-text);margin-right:18px">04</span>复习讲义</div>
+    <div style="border-top:1px solid var(--line2);border-bottom:1px solid var(--line2)"><span style="color:var(--orange-text);margin-right:18px">05</span>题库练习</div>
+  </div>
+  <div class="bar" style="top:680px"></div>
+  <div class="abs mono" style="left:72px;top:704px;font-size:18px;color:var(--ink)">henukit.cn/library</div>
+  <div class="abs mono" style="right:72px;top:704px;font-size:18px">学生自主运营 · 非河南大学官方项目</div>
+</div>
+
+<!-- 3. 方形图 1080×1080 -->
+<div class="pg" id="p-square">
+  <div class="abs logo" style="left:72px;top:60px;font-size:40px">henukit<i>°</i></div>
+  <div class="abs idx" style="right:72px;top:80px;font-size:18px">KEEP IN TOUCH</div>
+  <div class="bar" style="top:130px"></div>
+  <div class="abs idx" style="left:72px;top:190px;font-size:22px">期末复习，<b>先找真题</b></div>
+  <div class="abs h1" style="left:66px;top:236px;font-size:128px">河大期末<br>复习资料库</div>
+  <div class="rule" style="left:72px;top:540px;width:120px"></div>
+  <div class="abs body" style="left:72px;top:572px;font-size:34px;color:var(--ink)">50 个科目、760 多个文件，<br>全部免费，不卖资料。</div>
+  <div id="sqArt"></div>
+  <div class="abs num" style="left:72px;top:880px;font-size:64px"><span style="color:var(--orange)">→</span> henukit.cn/library</div>
+  <div class="bar" style="top:990px"></div>
+  <div class="abs mono" style="left:72px;top:1012px;font-size:18px;color:var(--ink)">学生自主运营 · 非河南大学官方项目</div>
+  <div class="plus" style="right:72px;top:1004px;font-size:26px">+</div>
+</div>
+
+<script src="lineart.js"></script>
+<script>
+// 书脊线稿（设计规范 library.svg），静态
+function board(id, x, y, w, label) {
+  const host = document.getElementById(id), h = w * 2 / 3;
+  const b = document.createElement('div'); b.className = 'board';
+  Object.assign(b.style, { left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px' });
+  b.innerHTML = `<div class="fig" style="left:14px;top:10px;font-size:${Math.max(13, Math.round(w / 34))}px">${label}</div>` +
+    `<svg viewBox="0 0 240 160" width="${w}" height="${h}" fill="none" stroke="#161513" stroke-opacity=".64" style="left:0;top:0">${HK_ART.library}</svg>` +
+    `<div class="plus" style="right:10px;bottom:2px;font-size:20px">+</div>`;
+  b.querySelectorAll('svg *').forEach(e => e.setAttribute('vector-effect', 'non-scaling-stroke'));
+  host.replaceWith(b);
+}
+board('vArt', 744, 300, 264, 'FIG.01');
+board('coverArt', 1268, 200, 460, 'FIG.01 书脊 / SPINES');
+board('sqArt', 600, 560, 408, 'FIG.01 书脊 / SPINES');
+Promise.all([document.fonts.load('700 100px "Space Grotesk"'), document.fonts.load('400 20px "IBM Plex Mono"')])
+  .then(() => document.fonts.ready).then(() => { window.POSTER_READY = true; });
+</script>
+</body>
+</html>
